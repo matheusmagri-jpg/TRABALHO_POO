@@ -39,8 +39,10 @@ Lista de atividades de vetores e matrizes em **Java**, desenvolvida no **Apache 
 ## 🚀 Como rodar
 
 1. Abra a pasta do projeto no NetBeans (**File > Open Project**).
-2. Para rodar uma atividade específica, clique com o botão direito no arquivo desejado e escolha **Run File** (`Shift + F6`).
-3. Ou aperte `F6` (**Run Project**) para abrir o menu e escolher a atividade pelo número.
+2. Em **Source Packages**, abra o pacote da atividade (por exemplo, `Atividade1`).
+3. Clique com o botão direito no arquivo `.java` e escolha **Run File** (`Shift + F6`).
+
+Cada atividade tem o seu próprio `main` e roda sozinha. O projeto não tem menu, então use **Run File** em vez de **Run Project** (`F6`).
 
 > **⚠️ Atenção à formatação decimal:** Nas notas e nos valores com casas decimais (**Atividades 5 e 8**), use **vírgula**, por exemplo `7,5`. Com ponto (`7.5`) o programa para com erro.
 
@@ -78,8 +80,15 @@ A lista completa dos testes está na **seção 4.5** do trabalho.
 ## 📁 Pastas
 
 ```text
+TRABALHO_POO/
 ├── src/
-│   ├── AtividadeN/        # Código de cada atividade (1 a 10)
-│   ├── Desafio/           # Jogo da velha
-│   └── trabalho_poo/      # Menu do projeto
-└── versoes_anteriores/    # Versão antiga do trabalho escrito (fica fora do Git)
+│   ├── Atividade1/ ... Atividade10/   # Código de cada atividade
+│   └── Desafio/                       # Jogo da velha
+├── nbproject/                         # Configuração do projeto no NetBeans
+├── build.xml                          # Script do Ant, usado pelo NetBeans para compilar
+├── Trabalho_Cientifico_TRABALHO_POO.docx / .pdf
+├── Resumao do Trabalho.docx / .pdf
+└── README.md
+```
+
+As pastas `build/` e `dist/` são criadas pelo NetBeans ao compilar e ficam fora do Git.
